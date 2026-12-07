@@ -19,3 +19,5 @@ scripts": {
 inicialização padrao de typescript
 
 npm -y init
+
+projeto em andamento ainda nao finalizado 
